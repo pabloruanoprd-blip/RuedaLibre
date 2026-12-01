@@ -1,47 +1,97 @@
+
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rueda Libre | Taller y alquiler de bicicletas</title>
-  <link rel="stylesheet" href="estilos.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rueda Libre | Taller y alquiler de bicicletas</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
-  <header class="cabecera">
-    <img src="img/logo-blanco.svg" alt="Rueda Libre">
-    <p>Taller y alquiler de bicicletas en Getafe</p>
-  </header>
-  <div class="layout">
-    <nav class="menu" aria-label="Navegación principal">
-      <div class="menu-cabecera">
-        <h2>Menú</h2>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="enlaces-menu">Mostrar menú</button>
-      </div>
-      <ul id="enlaces-menu">
-        <li><a href="index2.0.html" aria-current="page">Inicio</a></li>
-        <li><a href="servicios2.0.html">Servicios</a></li>
-        <li><a href="tarifas2.0.html">Precios</a></li>
-        <li><a href="reservas2.0.html">Reservas</a></li>
-        <li><a href="contacto2.0.html">Contacto</a></li>
-        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
-      </ul>
-    </nav>
-    <main>
-      <p class="aviso-oferta"><strong>Oferta:</strong> revisión gratis con tu primera compra.</p>
-      <h1>Bienvenidos a Rueda Libre</h1>
-      <p><span class="novedad">¡Nuevo!</span> Ahora alquilamos bicicletas eléctricas.</p>
-      <section class="presentacion" aria-label="Presentación">
-        <img src="img/foto-bici-grande.png" alt="Bicicleta disponible en Rueda Libre">
-        <div>
-          <p>Rueda Libre es un taller de bicicletas en Getafe desde 2009. Reparamos todo tipo de bicicletas y también alquilamos bicicletas eléctricas.</p>
-          <p>Pasa por la tienda y te lo contamos todo.</p>
-          <p class="horario"><strong>Horario:</strong> de lunes a viernes de 9:30 a 14:00 y de 16:30 a 20:00. Sábados de 10:00 a 14:00.</p>
-          <p>Descubre <a href="servicios2.0.html">nuestros servicios</a> y consulta <a href="tarifas2.0.html">los precios</a>.</p>
-        </div>
-      </section>
-    </main>
-  </div>
-  <footer>&copy; Rueda Libre 2009</footer>
-  <script src="menu.js"></script>
+
+    <header class="cabecera">
+        <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        <p>Taller y alquiler de bicicletas en Getafe</p>
+    </header>
+
+    <div class="layout">
+
+        <nav class="menu" aria-label="Navegación principal">
+
+            <input type="checkbox" id="menu-check">
+
+            <label for="menu-check" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="texto-menu">Menú</span>
+            </label>
+
+            <ul id="enlaces-menu">
+                <li><a href="index2.0.html" aria-current="page">Inicio</a></li>
+                <li><a href="servicios2.0.html">Servicios</a></li>
+                <li><a href="tarifas2.0.html">Precios</a></li>
+                <li><a href="reservas2.0.html">Reservas</a></li>
+                <li><a href="contacto2.0.html">Contacto</a></li>
+                <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+            </ul>
+
+        </nav>
+
+        <main>
+
+            <p class="aviso-oferta">
+                <strong>Oferta:</strong> revisión gratis con tu primera compra.
+            </p>
+
+            <h1>Bienvenidos a Rueda Libre</h1>
+
+            <p>
+                <span class="novedad">¡Nuevo!</span>
+                Ahora alquilamos bicicletas eléctricas.
+            </p>
+
+            <section class="presentacion" aria-label="Presentación">
+
+                <img src="img/foto-bici-grande.png"
+                     alt="Bicicleta disponible en Rueda Libre">
+
+                <div>
+                    <p>
+                        Rueda Libre es un taller de bicicletas en Getafe
+                        desde 2009. Reparamos todo tipo de bicicletas y
+                        también alquilamos bicicletas eléctricas.
+                    </p>
+
+                    <p>
+                        Pasa por la tienda y te lo contamos todo.
+                    </p>
+
+                    <p class="horario">
+                        <strong>Horario:</strong> de lunes a viernes de
+                        9:30 a 14:00 y de 16:30 a 20:00.
+                        Sábados de 10:00 a 14:00.
+                    </p>
+
+                    <p>
+                        Descubre
+                        <a href="servicios2.0.html">nuestros servicios</a>
+                        y consulta
+                        <a href="tarifas2.0.html">los precios</a>.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <footer>
+        <p>&copy; Rueda Libre 2009</p>
+    </footer>
+
 </body>
 </html>
+```
