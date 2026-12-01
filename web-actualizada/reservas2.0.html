@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservas | Rueda Libre</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <img src="img/logo-blanco.svg" alt="Rueda Libre">
+    <p>Taller y alquiler de bicicletas en Getafe</p>
+  </header>
+  <div class="layout">
+    <nav class="menu" aria-label="Navegación principal">
+      <div class="menu-cabecera">
+        <h2>Menú</h2>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="enlaces-menu">Mostrar menú</button>
+      </div>
+      <ul id="enlaces-menu">
+        <li><a href="index2.0.html">Inicio</a></li>
+        <li><a href="servicios2.0.html">Servicios</a></li>
+        <li><a href="tarifas2.0.html">Precios</a></li>
+        <li><a href="reservas2.0.html" aria-current="page">Reservas</a></li>
+        <li><a href="contacto2.0.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Reservas</h1>
+      <p>Completa el formulario para preparar tu solicitud de reserva.</p>
+      <form class="formulario" action="mailto:carmen@ruedalibre.example" method="post" enctype="text/plain">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" autocomplete="name" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" required>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+
+        <label for="fecha">Día de reserva</label>
+        <input id="fecha" name="fecha" type="date" required>
+
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" name="comentarios"></textarea>
+
+        <button class="boton" type="submit">Enviar solicitud</button>
+      </form>
+    </main>
+  </div>
+  <footer>&copy; Rueda Libre 2009</footer>
+  <script src="menu.js"></script>
+</body>
+</html>

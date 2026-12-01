@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios | Rueda Libre</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <img src="img/logo-blanco.svg" alt="Rueda Libre">
+    <p>Taller y alquiler de bicicletas en Getafe</p>
+  </header>
+  <div class="layout">
+    <nav class="menu" aria-label="Navegación principal">
+      <div class="menu-cabecera">
+        <h2>Menú</h2>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="enlaces-menu">Mostrar menú</button>
+      </div>
+      <ul id="enlaces-menu">
+        <li><a href="index2.0.html">Inicio</a></li>
+        <li><a href="servicios2.0.html" aria-current="page">Servicios</a></li>
+        <li><a href="tarifas2.0.html">Precios</a></li>
+        <li><a href="reservas2.0.html">Reservas</a></li>
+        <li><a href="contacto2.0.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Nuestros servicios</h1>
+      <div class="tarjetas">
+        <section class="tarjeta">
+          <img src="img/montana.jpg" srcset="img/bici-montana-400.jpg 400w, img/bici-montana-800.jpg 800w" sizes="(max-width: 40em) calc(100vw - 3.5rem), 260px" alt="Bicicleta de montaña">
+          <h2>Alquiler de bicicletas</h2>
+          <p>Tenemos bicicletas de montaña, urbanas y plegables.</p>
+          <p>Alquílalas por horas, días o fines de semana.</p>
+          <p>Casco, candado y cargador incluidos.</p>
+        </section>
+        <section class="tarjeta">
+          <img src="img/taller.jpg" srcset="img/taller-400.jpg 400w, img/taller-800.jpg 800w" sizes="(max-width: 40em) calc(100vw - 3.5rem), 260px" alt="Trabajo de reparación en el taller">
+          <h2>Taller</h2>
+          <ul>
+            <li>Cambio de cámara</li>
+            <li>Ajuste de frenos y cambios</li>
+            <li>Centrado de ruedas</li>
+            <li>Revisión de batería y motor</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+  <footer>&copy; Rueda Libre 2009</footer>
+  <script src="menu.js"></script>
+</body>
+</html>

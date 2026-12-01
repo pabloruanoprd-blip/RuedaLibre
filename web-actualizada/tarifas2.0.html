@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precios | Rueda Libre</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <img src="img/logo-blanco.svg" alt="Rueda Libre">
+    <p>Taller y alquiler de bicicletas en Getafe</p>
+  </header>
+  <div class="layout">
+    <nav class="menu" aria-label="Navegación principal">
+      <div class="menu-cabecera">
+        <h2>Menú</h2>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="enlaces-menu">Mostrar menú</button>
+      </div>
+      <ul id="enlaces-menu">
+        <li><a href="index2.0.html">Inicio</a></li>
+        <li><a href="servicios2.0.html">Servicios</a></li>
+        <li><a href="tarifas2.0.html" aria-current="page">Precios</a></li>
+        <li><a href="reservas2.0.html">Reservas</a></li>
+        <li><a href="contacto2.0.html">Contacto</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Precios</h1>
+      <div class="tabla-contenedor">
+        <table>
+          <caption>Alquiler de bicicletas</caption>
+          <thead>
+            <tr>
+              <th scope="col">Modelo</th>
+              <th scope="col">Hora</th>
+              <th scope="col">Día</th>
+              <th scope="col">Fin de semana</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Urbana</th><td>6 €</td><td>25 €</td><td>45 €</td></tr>
+            <tr><th scope="row">Montaña</th><td>9 €</td><td>38 €</td><td>70 €</td></tr>
+            <tr><th scope="row">Plegable</th><td>5 €</td><td>20 €</td><td>35 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><del>Fianza anterior: 30 €</del> Fianza actual: 50 €</p>
+      <section>
+        <h2>Precios del taller</h2>
+        <ul>
+          <li>Revisión básica: 25 €</li>
+          <li>Cambio de cámara: 12 €</li>
+          <li>Ajuste de frenos: 15 €</li>
+          <li>Revisión de batería y motor: 30 €</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <footer>&copy; Rueda Libre 2009</footer>
+  <script src="menu.js"></script>
+</body>
+</html>
