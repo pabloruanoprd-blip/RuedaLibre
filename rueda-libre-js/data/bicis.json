@@ -10,7 +10,7 @@
     "id": "B002",
     "nombre": "Paseo Azul",
     "tipo": "urbana",
-    "precioDia": 20,
+    "precioDia": 22,
     "disponible": true
   },
   {
@@ -24,7 +24,7 @@
     "id": "B004",
     "nombre": "Sendero 29",
     "tipo": "montaña",
-    "precioDia": 25,
+    "precioDia": 27,
     "disponible": false
   },
   {
@@ -38,15 +38,15 @@
     "id": "B006",
     "nombre": "Voltio City",
     "tipo": "eléctrica",
-    "precioDia": 35,
-    "disponible": true
+    "precioDia": 39,
+    "disponible": false
   },
   {
     "id": "B007",
     "nombre": "Ruta Ligera",
     "tipo": "urbana",
-    "precioDia": 18,
-    "disponible": false
+    "precioDia": 17,
+    "disponible": true
   },
   {
     "id": "B008",

@@ -27,7 +27,7 @@ La reserva tiene los campos `id`, `cliente`, `bicis`, `inicio`, `fin` y `estado`
 ```json
 {
   "id": "R001",
-  "cliente": "Ana Pérez",
+  "cliente": "Maria Garcia",
   "bicis": ["B001", "B003"],
   "inicio": "2026-12-12T00:00:00.000Z",
   "fin": "2026-12-14T00:00:00.000Z",

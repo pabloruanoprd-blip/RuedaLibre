@@ -13,6 +13,11 @@ No se han inventado cifras: los valores siguientes deben anotarse después de ab
 | **Total** | **Pendiente** | **Pendiente** | **Pendiente** |
 
 **Petición más lenta:** pendiente de comprobar en la columna *Time / Tiempo* de DevTools.
+Hay 9 peticiones.
+Precio.js,datos.js y catalogo.js tardan 5ms,las que más.
+index.js solo 2ms.
+Todas pesan lo mismo 242B
+Hay una peticion ws, que queda pendiante
 
 ## Cómo completar la medición
 

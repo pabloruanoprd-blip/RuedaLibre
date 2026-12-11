@@ -4,6 +4,9 @@ import fs from "node:fs";
 const bicis = cargarBicis(fs.readFileSync(new URL("../data/bicis.json", import.meta.url), "utf8"));
 let correctas = 0;
 function check(descripcion, condicion) { if (!condicion) throw new Error(`FALLO: ${descripcion}`); correctas++; console.log(`✓ ${descripcion}`); }
+
+// Ocho comprobaciones de catálogo: ordenar, buscar y paginar.
+
 check("Ordena precios de menor a mayor", ordenar(bicis, "precio", "asc")[0].precioDia === 18);
 check("Ordena precios de mayor a menor", ordenar(bicis, "precio", "desc")[0].precioDia === 35);
 check("Ordenar no modifica el array original", bicis[0].id === "B001");
