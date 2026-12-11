@@ -1,0 +1,58 @@
+[
+  {
+    "id": "B001",
+    "nombre": "Ciudad Verde",
+    "tipo": "urbana",
+    "precioDia": 20,
+    "disponible": true
+  },
+  {
+    "id": "B002",
+    "nombre": "Paseo Azul",
+    "tipo": "urbana",
+    "precioDia": 22,
+    "disponible": true
+  },
+  {
+    "id": "B003",
+    "nombre": "Sierra Pro",
+    "tipo": "montaña",
+    "precioDia": 25,
+    "disponible": true
+  },
+  {
+    "id": "B004",
+    "nombre": "Sendero 29",
+    "tipo": "montaña",
+    "precioDia": 27,
+    "disponible": false
+  },
+  {
+    "id": "B005",
+    "nombre": "Energía Plus",
+    "tipo": "eléctrica",
+    "precioDia": 35,
+    "disponible": true
+  },
+  {
+    "id": "B006",
+    "nombre": "Voltio City",
+    "tipo": "eléctrica",
+    "precioDia": 39,
+    "disponible": false
+  },
+  {
+    "id": "B007",
+    "nombre": "Ruta Ligera",
+    "tipo": "urbana",
+    "precioDia": 17,
+    "disponible": true
+  },
+  {
+    "id": "B008",
+    "nombre": "Montaña Norte",
+    "tipo": "montaña",
+    "precioDia": 27,
+    "disponible": true
+  }
+]

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Taller y alquiler de bicicletas en Getafe.">
+  <title>Rueda Libre | Taller y alquiler de bicicletas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <a class="marca" href="index.html">Rueda Libre</a>
+    <nav aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#catalogo">Bicicletas</a>
+      <a href="#horario">Horario</a>
+    </nav>
+  </header>
+  <main class="contenedor">
+    <section class="hero">
+      <p class="ceja">Taller y alquiler desde 2009</p>
+      <h1>Tu próxima ruta empieza aquí</h1>
+      <p>Reparamos tu bicicleta y te ayudamos a encontrar la compañera perfecta para cada recorrido.</p>
+      <a class="boton" href="#catalogo">Descubre nuestras bicicletas</a>
+    </section>
+    <section id="servicios" class="seccion" aria-labelledby="servicios-titulo">
+      <h2 id="servicios-titulo">Nuestros servicios</h2>
+      <p>Reparamos todo tipo de bicicletas y alquilamos bicicletas urbanas, de montaña y eléctricas.</p>
+    </section>
+    <section class="seccion precio-destacado" aria-labelledby="precio-titulo">
+      <div><p class="ceja">Precio orientativo</p><h2 id="precio-titulo">Alquiler de bicicleta urbana</h2>
+      <p>Precio de un día, IVA incluido.</p></div>
+      <p id="precio-bici" class="precio" aria-live="polite">Calculando precio…</p>
+    </section>
+    <section id="catalogo" class="seccion" aria-labelledby="catalogo-titulo">
+      <h2 id="catalogo-titulo">Nuestra flota</h2>
+      <p id="estado-catalogo" aria-live="polite">Cargando bicicletas…</p>
+      <div id="lista-bicis" class="catalogo"></div>
+    </section>
+    <section id="horario" class="seccion" aria-labelledby="horario-titulo">
+      <h2 id="horario-titulo">Horario</h2>
+      <p>De lunes a viernes, de 9:30 a 14:00 y de 16:30 a 20:00.</p>
+      <p>Sábados, de 10:00 a 14:00.</p>
+    </section>
+  </main>
+  <footer class="pie"><p>&copy; <span id="anio"></span> Rueda Libre · Versión <span id="version-app">—</span></p></footer>
+</body>
+</html>
