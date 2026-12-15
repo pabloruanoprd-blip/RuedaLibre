@@ -1,9 +1,8 @@
 {
-  "name": "rueda-libre-js",
+  "name": "rueda-libre",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/precios.test.js && node tests/catalogo.test.js"
+    "test": "node --test"
   }
 }
