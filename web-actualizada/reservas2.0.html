@@ -1,9 +1,9 @@
-```html
 <!doctype html>
 <html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Reserva cita de taller o alquila una bicicleta eléctrica en Rueda Libre (Getafe) de forma rápida y sencilla.">
     <title>Reservas | Rueda Libre</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -11,7 +11,9 @@
 <body>
 
     <header class="cabecera">
-        <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        <a href="index2.0.html" class="logo" aria-label="Rueda Libre - Inicio">
+            <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        </a>
         <p>Taller y alquiler de bicicletas en Getafe</p>
     </header>
 
@@ -44,58 +46,129 @@
             <h1>Reservas</h1>
 
             <p>
-                Completa el formulario para preparar tu solicitud de reserva.
+                Elige si quieres pedir cita en el taller o reservar una bicicleta eléctrica
+                y te confirmaremos disponibilidad lo antes posible.
             </p>
 
-            <form class="formulario"
+            <p class="horario">
+                <strong>Horario de entrega y recogida:</strong> lunes a viernes de 9:30 a 14:00 y de 16:30 a 20:00 · Sábados de 10:00 a 14:00.
+            </p>
+
+            <form id="form-reservas"
+                  class="formulario"
                   action="mailto:carmen@ruedalibre.example"
                   method="post"
                   enctype="text/plain">
 
-                <label for="nombre">Nombre</label>
-                <input id="nombre"
-                       name="nombre"
-                       type="text"
-                       autocomplete="name"
-                       required>
+                <fieldset>
+                    <legend>1. ¿Qué quieres reservar?</legend>
 
-                <label for="correo">Correo electrónico</label>
-                <input id="correo"
-                       name="correo"
-                       type="email"
-                       autocomplete="email"
-                       required>
+                    <label>
+                        <input type="radio" name="tipo_reserva" value="taller" checked>
+                        Cita de taller / reparación
+                    </label>
 
-                <label for="telefono">Teléfono</label>
-                <input id="telefono"
-                       name="telefono"
-                       type="tel"
-                       autocomplete="tel">
+                    <label>
+                        <input type="radio" name="tipo_reserva" value="alquiler_ebike">
+                        Alquiler de bicicleta eléctrica
+                    </label>
 
-                <label for="fecha">Día de reserva</label>
-                <input id="fecha"
-                       name="fecha"
-                       type="date"
-                       required>
+                    <label>
+                        <input type="radio" name="tipo_reserva" value="revision_compra">
+                        Revisión gratuita por primera compra
+                    </label>
+                </fieldset>
 
-                <label for="comentarios">Comentarios</label>
-                <textarea id="comentarios"
-                          name="comentarios"></textarea>
+                <fieldset>
+                    <legend>2. Fecha y detalles</legend>
 
-                <button class="boton" type="submit">
-                    Enviar solicitud
-                </button>
+                    <label for="fecha">Día preferido</label>
+                    <input id="fecha"
+                           name="fecha"
+                           type="date"
+                           required>
+
+                    <label for="franja">Franja horaria</label>
+                    <select id="franja" name="franja">
+                        <option value="manana">Mañana (9:30 – 14:00 / Sábados 10:00 – 14:00)</option>
+                        <option value="tarde">Tarde (16:30 – 20:00)</option>
+                    </select>
+
+                    <label for="comentarios">Comentarios (modelo de bici, avería o duración del alquiler)</label>
+                    <textarea id="comentarios"
+                              name="comentarios"
+                              placeholder="Ej. Ajuste de cambios y purgado de freno delantero, o alquiler de e-bike para el sábado completo."></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Tus datos de contacto</legend>
+
+                    <label for="nombre">Nombre completo</label>
+                    <input id="nombre"
+                           name="nombre"
+                           type="text"
+                           autocomplete="name"
+                           placeholder="Tu nombre y apellidos"
+                           required>
+
+                    <label for="correo">Correo electrónico</label>
+                    <input id="correo"
+                           name="correo"
+                           type="email"
+                           autocomplete="email"
+                           placeholder="tu@correo.com"
+                           required>
+
+                    <label for="telefono">Teléfono (para confirmación rápida)</label>
+                    <input id="telefono"
+                           name="telefono"
+                           type="tel"
+                           autocomplete="tel"
+                           placeholder="600 000 000"
+                           required>
+
+                    <label>
+                        <input type="checkbox" name="privacidad" required>
+                        He leído y acepto el uso de mis datos para gestionar esta reserva.
+                    </label>
+                </fieldset>
+
+                <div class="botones">
+                    <button class="boton" type="submit">
+                        Enviar solicitud de reserva
+                    </button>
+                    <button type="reset">
+                        Limpiar formulario
+                    </button>
+                </div>
+
+                <p id="estado-reserva" role="status" aria-live="polite"></p>
 
             </form>
+
+            <noscript>
+                <p class="horario">
+                    JavaScript está desactivado. Puedes enviar la solicitud básica del formulario;
+                    indica el modelo de bicicleta y las fechas en Comentarios.
+                </p>
+            </noscript>
 
         </main>
 
     </div>
 
     <footer>
-        <p>&copy; Rueda Libre 2009</p>
+        <p><strong>Rueda Libre</strong> — Taller y alquiler de bicicletas en Getafe desde 2009</p>
+        <p>
+            <a href="index2.0.html">Inicio</a> ·
+            <a href="servicios2.0.html">Servicios</a> ·
+            <a href="tarifas2.0.html">Precios</a> ·
+            <a href="contacto2.0.html">Contacto</a>
+        </p>
+        <p>&copy; Rueda Libre 2009 – 2026</p>
     </footer>
 
+    <script type="module" src="app.js"></script>
 </body>
 </html>
-```
+

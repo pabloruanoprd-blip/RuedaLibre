@@ -1,9 +1,9 @@
-```html
 <!doctype html>
 <html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tarifas de alquiler de bicicletas (urbanas, montaña, plegables y eléctricas) y precios de taller mecánico en Rueda Libre, Getafe.">
     <title>Precios | Rueda Libre</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -11,7 +11,9 @@
 <body>
 
     <header class="cabecera">
-        <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        <a href="index2.0.html" class="logo" aria-label="Rueda Libre - Inicio">
+            <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        </a>
         <p>Taller y alquiler de bicicletas en Getafe</p>
     </header>
 
@@ -43,74 +45,144 @@
 
             <h1>Precios</h1>
 
-            <div class="tabla-contenedor">
-
-                <table>
-
-                    <caption>Alquiler de bicicletas</caption>
-
-                    <thead>
-                        <tr>
-                            <th scope="col">Modelo</th>
-                            <th scope="col">Hora</th>
-                            <th scope="col">Día</th>
-                            <th scope="col">Fin de semana</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-                        <tr>
-                            <th scope="row">Urbana</th>
-                            <td>6 €</td>
-                            <td>25 €</td>
-                            <td>45 €</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">Montaña</th>
-                            <td>9 €</td>
-                            <td>38 €</td>
-                            <td>70 €</td>
-                        </tr>
-
-                        <tr>
-                            <th scope="row">Plegable</th>
-                            <td>5 €</td>
-                            <td>20 €</td>
-                            <td>35 €</td>
-                        </tr>
-                    </tbody>
-
-                </table>
-
-            </div>
-
-            <p>
-                <del>Fianza anterior: 30 €</del>
-                Fianza actual: 50 €
+            <p class="servicios-intro">
+                Tarifas claras sin sorpresas. Todos los alquileres incluyen casco, candado
+                y asistencia básica; en el taller confirmamos presupuesto antes de intervenir.
             </p>
 
-            <section>
+            <section aria-labelledby="titulo-alquiler">
+                <h2 id="titulo-alquiler">Tarifas de alquiler</h2>
 
-                <h2>Precios del taller</h2>
+                <div class="tabla-contenedor">
+                    <table>
+                        <caption>Alquiler de bicicletas por modelo y duración</caption>
 
-                <ul>
-                    <li>Revisión básica: 25 €</li>
-                    <li>Cambio de cámara: 12 €</li>
-                    <li>Ajuste de frenos: 15 €</li>
-                    <li>Revisión de batería y motor: 30 €</li>
-                </ul>
+                        <thead>
+                            <tr>
+                                <th scope="col">Modelo</th>
+                                <th scope="col">Hora</th>
+                                <th scope="col">Día completo</th>
+                                <th scope="col">Fin de semana</th>
+                            </tr>
+                        </thead>
 
+                        <tbody>
+                            <tr>
+                                <th scope="row">Urbana</th>
+                                <td>6 €</td>
+                                <td>25 €</td>
+                                <td>45 €</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Montaña</th>
+                                <td>9 €</td>
+                                <td>38 €</td>
+                                <td>70 €</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Plegable</th>
+                                <td>5 €</td>
+                                <td>20 €</td>
+                                <td>35 €</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Eléctrica <span class="novedad">Nuevo</span></th>
+                                <td>12 €</td>
+                                <td>48 €</td>
+                                <td>85 €</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="horario">
+                    <strong>Condiciones de alquiler:</strong>
+                    <del>Fianza anterior: 30 €</del> · <strong>Fianza actual: 50 €</strong>
+                    (reembolsable al devolver la bicicleta en buen estado).
+                </p>
             </section>
+
+            <section aria-labelledby="titulo-taller">
+                <h2 id="titulo-taller">Precios orientativos de taller</h2>
+
+                <div class="tabla-contenedor">
+                    <table>
+                        <caption>Servicios habituales de mecánica y puesta a punto</caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Servicio</th>
+                                <th scope="col">Incluye</th>
+                                <th scope="col">Precio</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Revisión básica</th>
+                                <td>Ajuste de frenos y cambios, engrase de transmisión y presión</td>
+                                <td><strong>25 €</strong></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Cambio de cámara</th>
+                                <td>Mano de obra y revisión interior de cubierta</td>
+                                <td><strong>12 €</strong></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Ajuste de frenos</th>
+                                <td>Centrado de pinza/zapatas y tensado (por rueda)</td>
+                                <td><strong>15 €</strong></td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Revisión de batería y motor</th>
+                                <td>Diagnóstico eléctrico y comprobación de carga en e-bikes</td>
+                                <td><strong>30 €</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="servicios-cta" aria-labelledby="titulo-cta-precios">
+                <h2 id="titulo-cta-precios">¿Listo para reservar tu bicicleta o cita de taller?</h2>
+                <p>
+                    Elige día y franja horaria en menos de un minuto o consúltanos si buscas una reparación específica.
+                </p>
+                <div class="botones">
+                    <a href="reservas2.0.html" class="boton">Hacer una reserva</a>
+                    <a href="contacto2.0.html" class="boton secundario">Pedir presupuesto</a>
+                </div>
+            </section>
+
+            <noscript>
+                <p class="horario">
+                    JavaScript está desactivado. Las tarifas mostradas en esta página siguen disponibles;
+                    el catálogo adicional de bicicletas necesita JavaScript.
+                </p>
+            </noscript>
 
         </main>
 
     </div>
 
     <footer>
-        <p>&copy; Rueda Libre 2009</p>
+        <p><strong>Rueda Libre</strong> — Taller y alquiler de bicicletas en Getafe desde 2009</p>
+        <p>
+            <a href="index2.0.html">Inicio</a> ·
+            <a href="servicios2.0.html">Servicios</a> ·
+            <a href="reservas2.0.html">Reservas</a> ·
+            <a href="contacto2.0.html">Contacto</a>
+        </p>
+        <p>&copy; Rueda Libre 2009 – 2026</p>
     </footer>
 
+    <script type="module" src="app.js"></script>
 </body>
 </html>
-```
+

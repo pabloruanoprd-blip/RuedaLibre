@@ -1,9 +1,9 @@
-```html
 <!doctype html>
 <html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Servicios de alquiler de bicicletas y taller mecánico en Getafe: puesta a punto, frenos, cambios, ruedas y bicicletas eléctricas.">
     <title>Servicios | Rueda Libre</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -11,7 +11,9 @@
 <body>
 
     <header class="cabecera">
-        <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        <a href="index2.0.html" class="logo" aria-label="Rueda Libre - Inicio">
+            <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        </a>
         <p>Taller y alquiler de bicicletas en Getafe</p>
     </header>
 
@@ -43,9 +45,14 @@
 
             <h1>Nuestros servicios</h1>
 
+            <p class="servicios-intro">
+                En <strong>Rueda Libre</strong> combinamos taller multimarca con alquiler de bicicletas
+                en Getafe para que puedas rodar sin preocupaciones, tanto en ciudad como en ruta.
+            </p>
+
             <div class="tarjetas">
 
-                <section class="tarjeta">
+                <article class="tarjeta">
 
                     <img
                         src="img/montana.jpg"
@@ -54,23 +61,25 @@
                         sizes="(max-width: 40em) calc(100vw - 3.5rem), 260px"
                         alt="Bicicleta de montaña">
 
-                    <h2>Alquiler de bicicletas</h2>
+                    <h3>Alquiler de bicicletas</h3>
 
                     <p>
-                        Tenemos bicicletas de montaña, urbanas y plegables.
+                        Disponemos de bicicletas de montaña, urbanas, plegables y eléctricas.
                     </p>
 
                     <p>
-                        Alquílalas por horas, días o fines de semana.
+                        Alquiler por horas, días completos o fines de semana, con casco,
+                        candado y cargador (en modelos eléctricos) incluidos.
                     </p>
 
-                    <p>
-                        Casco, candado y cargador incluidos.
-                    </p>
+                    <div class="botones">
+                        <a href="reservas2.0.html" class="boton">Reservar bicicleta</a>
+                        <a href="tarifas2.0.html" class="boton secundario">Ver precios</a>
+                    </div>
 
-                </section>
+                </article>
 
-                <section class="tarjeta">
+                <article class="tarjeta">
 
                     <img
                         src="img/taller.jpg"
@@ -79,27 +88,57 @@
                         sizes="(max-width: 40em) calc(100vw - 3.5rem), 260px"
                         alt="Trabajo de reparación en el taller">
 
-                    <h2>Taller</h2>
+                    <h3>Taller mecánico</h3>
 
                     <ul>
-                        <li>Cambio de cámara</li>
-                        <li>Ajuste de frenos y cambios</li>
-                        <li>Centrado de ruedas</li>
-                        <li>Revisión de batería y motor</li>
+                        <li>Cambio de cámara y cubierta</li>
+                        <li>Ajuste de frenos (disco y zapata) y cambios</li>
+                        <li>Centrado y revisión de ruedas</li>
+                        <li>Revisión de batería y motor en bicicletas eléctricas</li>
                     </ul>
 
-                </section>
+                    <div class="botones">
+                        <a href="reservas2.0.html" class="boton">Pedir cita de taller</a>
+                    </div>
+
+                </article>
 
             </div>
+
+            <section class="servicios-cta" aria-labelledby="titulo-cta-servicios">
+                <h2 id="titulo-cta-servicios">¿No sabes qué necesita tu bicicleta?</h2>
+                <p>
+                    Tráela al taller en Getafe o escríbenos y te orientamos antes de empezar.
+                </p>
+                <div class="botones">
+                    <a href="contacto2.0.html" class="boton">Ir a contacto</a>
+                    <a href="preguntas-frecuentes.html" class="boton secundario">Preguntas frecuentes</a>
+                </div>
+            </section>
+
+            <noscript>
+                <p class="horario">
+                    JavaScript está desactivado. Los servicios y la información de esta página siguen disponibles;
+                    el catálogo adicional de bicicletas necesita JavaScript.
+                </p>
+            </noscript>
 
         </main>
 
     </div>
 
     <footer>
-        <p>&copy; Rueda Libre 2009</p>
+        <p><strong>Rueda Libre</strong> — Taller y alquiler de bicicletas en Getafe desde 2009</p>
+        <p>
+            <a href="index2.0.html">Inicio</a> ·
+            <a href="tarifas2.0.html">Precios</a> ·
+            <a href="reservas2.0.html">Reservas</a> ·
+            <a href="contacto2.0.html">Contacto</a>
+        </p>
+        <p>&copy; Rueda Libre 2009 – 2026</p>
     </footer>
 
+    <script type="module" src="app.js"></script>
 </body>
 </html>
-```
+

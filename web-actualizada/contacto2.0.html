@@ -1,9 +1,9 @@
-```html
 <!doctype html>
 <html lang="es">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contacta con Rueda Libre en Getafe: dirección, teléfono, correo, horario y mapa de ubicación del taller y alquiler de bicicletas.">
     <title>Contacto | Rueda Libre</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -11,7 +11,9 @@
 <body>
 
     <header class="cabecera">
-        <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        <a href="index2.0.html" class="logo" aria-label="Rueda Libre - Inicio">
+            <img src="img/logo-blanco.svg" alt="Rueda Libre">
+        </a>
         <p>Taller y alquiler de bicicletas en Getafe</p>
     </header>
 
@@ -43,43 +45,85 @@
 
             <h1>Contacto</h1>
 
+            <p>
+                ¿Tienes dudas sobre una avería, disponibilidad de bicicletas eléctricas
+                o quieres pasar a vernos? Aquí tienes todos nuestros datos.
+            </p>
+
             <address>
-                Calle de la Rueda, 12<br>
-                28901 Getafe<br>
-                Teléfono:
-                <a href="tel:+34910000000">910 000 000</a><br>
-                Correo:
-                <a href="mailto:carmen@ruedalibre.example">
-                    carmen@ruedalibre.example
-                </a>
+                <p><strong>Dirección:</strong> Calle de la Rueda, 12 · 28901 Getafe</p>
+                <p><strong>Teléfono:</strong> <a href="tel:+34910000000">910 000 000</a></p>
+                <p><strong>Correo:</strong> <a href="mailto:carmen@ruedalibre.example">carmen@ruedalibre.example</a></p>
+                <p class="horario">
+                    <strong>Horario:</strong> lunes a viernes de 9:30 a 14:00 y de 16:30 a 20:00. Sábados de 10:00 a 14:00.
+                </p>
             </address>
 
-            <h2>Cómo llegar</h2>
+            <section aria-labelledby="titulo-mapa">
+                <h2 id="titulo-mapa">Cómo llegar</h2>
 
-            <iframe
-                class="mapa"
-                title="Mapa de ubicación en Getafe"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=-3.770370483398438%2C40.18411931650585%2C-3.6474609375000004%2C40.416894177003456&amp;layer=mapnik"
-                loading="lazy"
-                referrerpolicy="no-referrer">
-            </iframe>
+                <div class="mapa">
+                    <iframe
+                        title="Mapa de ubicación de Rueda Libre en Getafe"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-3.770370483398438%2C40.18411931650585%2C-3.6474609375000004%2C40.416894177003456&amp;layer=mapnik"
+                        loading="lazy"
+                        referrerpolicy="no-referrer">
+                    </iframe>
+                </div>
 
-            <p>
-                <a href="https://www.openstreetmap.org/#map=12/40.3006/-3.7089"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Ver el mapa en OpenStreetMap
-                </a>
-            </p>
+                <p>
+                    <a href="https://www.openstreetmap.org/#map=12/40.3006/-3.7089"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Abrir ubicación en OpenStreetMap
+                    </a>
+                </p>
+            </section>
+
+            <section aria-labelledby="titulo-mensaje">
+                <h2 id="titulo-mensaje">Escríbenos un mensaje</h2>
+
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Tu consulta</legend>
+
+                        <label for="nombre-contacto">Nombre</label>
+                        <input id="nombre-contacto" name="nombre" type="text" required placeholder="Tu nombre">
+
+                        <label for="correo-contacto">Correo electrónico</label>
+                        <input id="correo-contacto" name="correo" type="email" required placeholder="tu@correo.com">
+
+                        <label for="asunto-contacto">Asunto</label>
+                        <select id="asunto-contacto" name="asunto">
+                            <option value="taller">Consulta de taller o reparación</option>
+                            <option value="alquiler">Alquiler de bicicletas eléctricas</option>
+                            <option value="precios">Información de tarifas y disponibilidad</option>
+                            <option value="otro">Otro tema</option>
+                        </select>
+
+                        <label for="mensaje-contacto">Mensaje</label>
+                        <textarea id="mensaje-contacto" name="mensaje" required placeholder="Cuéntanos qué necesitas..."></textarea>
+
+                        <label>
+                            <input type="checkbox" name="privacidad" required>
+                            Acepto que se utilicen estos datos para responder a mi consulta.
+                        </label>
+                    </fieldset>
+
+                    <button type="submit">Enviar consulta</button>
+                </form>
+            </section>
 
         </main>
 
     </div>
 
     <footer>
-        <p>&copy; Rueda Libre 2009</p>
-    </footer>
-
-</body>
-</html>
-```
+        <p><strong>Rueda Libre</strong> — Taller y alquiler de bicicletas en Getafe desde 2009</p>
+        <p>
+            <a href="index2.0.html">Inicio</a> ·
+            <a href="servicios2.0.html">Servicios</a> ·
+            <a href="tarifas2.0.html">Precios</a> ·
+            <a href="reservas2.0.html">Reservas</a>
+        </p>
+        <p>&copy; Rueda Libre 2009 – 2026</p
