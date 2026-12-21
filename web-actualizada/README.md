@@ -17,9 +17,9 @@ Sitio web estático para **Rueda Libre**, un taller y servicio de alquiler de bi
 
 - Diseño adaptable y navegación entre las páginas.
 - Catálogo de bicicletas cargado desde `data/bicis.json`, con búsqueda, disponibilidad y selección para la reserva.
-- Tarifas del catálogo calculadas y mostradas en euros.
-- Validación de los datos de las solicitudes de reserva.
-- Etiquetas y estados accesibles para los elementos interactivos.
+- Tarifas del catálogo calculadas y mostradas en euros, con estimación del alquiler al enviar la solicitud (IVA incluido).
+- Validación en cliente de los datos, las fechas y la selección de bicicletas para las reservas.
+- Estados de validación y resultados anunciados mediante regiones accesibles.
 
 ## Abrir el sitio
 
@@ -33,13 +33,11 @@ Es necesario usar un servidor HTTP para que funcionen los módulos JavaScript y 
 
 ## Pruebas
 
-Las pruebas usan el ejecutor integrado de Node.js y no requieren instalar dependencias del proyecto. Con Node.js 22.7 o posterior, ejecuta desde esta carpeta:
+Las pruebas cubren la duración y validación de reservas, el cálculo de precios y la búsqueda del catálogo. Usan el ejecutor integrado de Node.js y no requieren instalar dependencias del proyecto. Con Node.js 22.7 o posterior, ejecuta desde esta carpeta:
 
 ```powershell
 node --test tests/*.test.js
 ```
-
-Las pruebas cubren la validación y exportación de reservas y el comportamiento de búsqueda con espera (`debounce`).
 
 ## Estructura
 

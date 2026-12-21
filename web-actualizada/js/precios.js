@@ -40,6 +40,24 @@ export class CalculadoraPrecios {
     return this.redondear(precio * (1 + iva));
   }
 
+  calcularPrecioAlquiler({ bicis, dias } = {}) {
+    if (!Array.isArray(bicis) || bicis.length === 0) {
+      throw new RangeError("El alquiler debe incluir al menos una bicicleta.");
+    }
+    if (!Number.isInteger(dias) || dias < 1 || dias > 365) {
+      throw new RangeError("Los días de alquiler deben ser un entero entre 1 y 365.");
+    }
+
+    const precioDiario = bicis.reduce((total, bici) => {
+      if (!bici || !Number.isFinite(bici.precioDia) || bici.precioDia < 0) {
+        throw new RangeError("Cada bicicleta debe tener una tarifa diaria válida.");
+      }
+      return total + bici.precioDia;
+    }, 0);
+
+    return this.precioFinal(precioDiario * dias);
+  }
+
   formatoEuro(cantidad) {
     if (!Number.isFinite(cantidad)) {
       throw new RangeError("La cantidad debe ser un número finito.");
