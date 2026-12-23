@@ -1229,6 +1229,14 @@ footer address {
         min-height: 42px;
     }
 
+    .menu-panel {
+        display: none;
+    }
+
+    #menu-check:checked ~ .menu-panel {
+        display: block;
+    }
+
     #menu-check:checked + .menu-toggle .hamburguesa > span:nth-child(1) {
         background: var(--green-mint);
         transform: translateY(7.5px) rotate(45deg);
