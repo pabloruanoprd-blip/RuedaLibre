@@ -19,7 +19,8 @@ Sitio web estático para **Rueda Libre**, un taller y servicio de alquiler de bi
 - Catálogo de bicicletas cargado desde `data/bicis.json`, con búsqueda, disponibilidad y selección para la reserva.
 - Tarifas del catálogo calculadas y mostradas en euros, con estimación del alquiler al enviar la solicitud (IVA incluido).
 - Validación en cliente de los datos, las fechas y la selección de bicicletas para las reservas.
-- Estados de validación y resultados anunciados mediante regiones accesibles.
+- Mensajes útiles y accesibles ante errores; los fallos inesperados se registran en consola sin exponer los datos personales de la reserva.
+- Mejora progresiva: la información y el formulario básico siguen disponibles sin JavaScript; los avisos `<noscript>` explican qué funciones dinámicas no estarán disponibles.
 
 ## Abrir el sitio
 
@@ -44,16 +45,16 @@ node --test tests/*.test.js
 ```text
 web-actualizada/
 ├── index2.0.html, servicios2.0.html, tarifas2.0.html, ...
-├── app.js                 # Inicio del catálogo y lógica de reservas
-├── menu.js                # Script auxiliar de navegación
 ├── estilos.css            # Estilos de las páginas
 ├── css/                   # Hoja de estilos usada por la página de inicio
 ├── data/bicis.json        # Datos del catálogo
-├── js/                    # Catálogo, precios, datos y reservas
+├── js/                    # Aplicación, navegación, catálogo, precios, datos y reservas
 ├── img/                   # Imágenes y logotipo
 ├── vid/                   # Vídeo y subtítulos
 └── tests/                 # Pruebas automatizadas
 ```
+
+Las páginas HTML enlazan los módulos con `<script type="module" src="js/...">`. `js/app.js` se carga en reservas, servicios y tarifas; sus imports usan rutas relativas dentro de `js/`. `js/menu.js` se carga en todas las páginas y mejora el cierre del menú con Escape o al seguir un enlace. El menú sigue funcionando mediante CSS si JavaScript está desactivado.
 
 ## Tecnologías y límites
 
