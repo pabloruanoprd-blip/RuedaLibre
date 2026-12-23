@@ -1,8 +1,8 @@
-import { AppCatalogo } from "./main.js";
-import { CargadorDatos } from "./datos.js";
-import { Catalogo } from "./catalogo.js";
-import { CalculadoraPrecios } from "./precios.js";
-import { calcularDiasAlquiler, GestorReservas } from "./reservas.js";
+import { AppCatalogo } from "./js/main.js";
+import { CargadorDatos } from "./js/datos.js";
+import { Catalogo } from "./js/catalogo.js";
+import { CalculadoraPrecios } from "./js/precios.js";
+import { calcularDiasAlquiler, GestorReservas } from "./js/reservas.js";
 
 const doc = globalThis.document;
 const datosUrl = "data/bicis.json";
