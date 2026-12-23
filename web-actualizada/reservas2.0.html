@@ -179,6 +179,63 @@
     </footer>
 
     <script type="module" src="app.js"></script>
+    <script>
+
+const form = document.querySelector("#form-reservas");
+const resumenPrecio = document.querySelector("#resumen-precio");
+const estadoReserva = document.querySelector("#estado-reserva");
+const inputCorreo = document.querySelector("#correo");
+const inputFecha = document.querySelector("#fecha");
+
+// Evitar fechas pasadas en el selector nativo
+inputFecha.min = new Date().toISOString().split("T")[0];
+
+function actualizarResumen() {
+  const datos = new FormData(form);
+  const tipo = datos.get("tipo_reserva");
+  const franja = datos.get("franja");
+
+  if (tipo === "alquiler_bici") {
+    resumenPrecio.textContent =
+      franja === "manana"
+        ? "Precio estimado alquiler (mañana): 18 €"
+        : "Precio estimado alquiler (tarde): 20 €";
+  } else if (tipo === "revision_compra") {
+    resumenPrecio.textContent = "Revisión gratuita por primera compra: 0 €";
+  } else {
+    resumenPrecio.textContent = "Cita de taller: presupuesto según avería.";
+  }
+}
+
+form.addEventListener("change", actualizarResumen);
+actualizarResumen();
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  // Limpiar mensajes personalizados previos antes de revalidar
+  inputCorreo.setCustomValidity("");
+
+  if (inputCorreo.validity.typeMismatch) {
+    inputCorreo.setCustomValidity("Introduce un correo válido, por ejemplo tu@correo.com.");
+  }
+
+  if (!form.reportValidity()) {
+    estadoReserva.textContent = "Revisa los campos marcados antes de enviar.";
+    return;
+  }
+
+  const reserva = Object.fromEntries(new FormData(form).entries());
+  console.log("Reserva lista:", reserva);
+
+  // Si quieres abrir el correo con los datos formateados en vez de fetch:
+  // const asunto = encodeURIComponent(`Reserva (${reserva.tipo_reserva}) - ${reserva.nombre}`);
+  // const cuerpo = encodeURIComponent(JSON.stringify(reserva, null, 2));
+  // window.location.href = `mailto:carmen@ruedalibre.example?subject=${asunto}&body=${cuerpo}`;
+
+  estadoReserva.textContent = `Solicitud preparada para ${reserva.nombre} (${reserva.fecha}, ${reserva.franja}).`;
+});
+    </script>
 </body>
 </html>
 
